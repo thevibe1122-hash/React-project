@@ -21,7 +21,7 @@ export function Cart(){
                     )
                 }    
             </div>  
-            < button className="checkout" >✅</button>  
+            < button className="checkout" title="Check out" >✅</button>  
         </div>
     )
 }
